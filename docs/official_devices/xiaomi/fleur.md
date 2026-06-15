@@ -4,6 +4,10 @@ pagination_next: null
 pagination_prev: null
 title: "Redmi Note 11S / POCO M4 Pro (fleur)*"
 ---
+
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+
 # Redmi Note 11S / POCO M4 Pro (fleur) - Discontinued
 :::info
 ## Device Information
@@ -33,15 +37,9 @@ Make sure to backup your data before proceeding. If you're from 4.14 based ROMs 
 3. Verify that your PC detects the device with `fastboot devices`.
 4. Flash the boot image onto your device using `fastboot flash boot boot.img`.
 5. Reboot into recovery mode by typing `fastboot reboot recovery` in command line or by holding `Power + Vol Up`.
+
 ### Installing ROM
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-```
-adb sideload halcyon_fleur-xxxxx.zip
-```
+<InstallRom codename="fleur" prefix="halcyon" />
+
 ## Troubleshooting
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

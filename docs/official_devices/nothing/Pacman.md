@@ -5,6 +5,9 @@ pagination_prev: null
 title: "Phone (2a) (Pacman)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+
 # Nothing Phone (2a) (Pacman)
 
 :::info
@@ -42,15 +45,7 @@ Make sure to backup your data before proceeding.
 6. Reboot into recovery mode by typing `fastboot reboot recovery` in command line.
 
 ### Installing the ROM
-1. Download the latest Halcyon build.
-2. Reboot into recovery mode.
-3. Perform a **Format Data**.
-4. Return to the main menu.
-5. Select **Apply update > Apply from ADB**.
-6. Sideload the ROM:
-```
-adb sideload ota-halcyon_Pacman-xxxxx.zip
-```
+<InstallRom codename="Pacman" prefix="ota-halcyon" />
 
 ## Troubleshooting
-If you encounter any issues during or after installation, feel free to ask in our chat group for help and solutions to common problems.
+<Troubleshooting />

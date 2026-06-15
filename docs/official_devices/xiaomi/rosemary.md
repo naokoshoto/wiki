@@ -5,6 +5,10 @@ pagination_prev: null
 title: "Redmi Note 10S / 11SE India / POCO M5s (rosemary)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+import FastbootNote from '@site/src/components/FastbootNote';
+
 # Redmi Note 10S / 11SE India / POCO M5s (rosemary)
 
 :::info
@@ -34,7 +38,7 @@ title: "Redmi Note 10S / 11SE India / POCO M5s (rosemary)"
 
 ### Fastboot package installation
 
-If you want to install using the Fastboot package, the complete installation guide is available [here](/fastboot-package). Otherwise, you can follow the instructions below to flash via recovery using ADB sideload.
+<FastbootNote />
 
 ### Installing Recovery
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
@@ -44,16 +48,7 @@ If you want to install using the Fastboot package, the complete installation gui
 6. Reboot into recovery mode by using `fastboot reboot recovery`.
 
 ### Installing ROM
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-```
-adb sideload halcyon_rosemary-xxxxx.zip
-```
+<InstallRom codename="rosemary" prefix="halcyon" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

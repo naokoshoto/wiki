@@ -5,6 +5,10 @@ pagination_prev: null
 title: "Redmi Note 14 5G / 14 SE / POCO M7 Pro 5G (beryl)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+import FastbootNote from '@site/src/components/FastbootNote';
+
 # Redmi Note 14 5G / 14 SE / POCO M7 Pro 5G (beryl)
 :::info
 ## Device Information
@@ -49,17 +53,7 @@ For the following steps, you must **download the OTA Package and Vendor Boot fil
 5. Reboot into Recovery Mode by typing `fastboot reboot` in command line, then immediately hold `Power + Vol Up` to boot to recovery.
 
 ### Installing ROM
-
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format Data (this will wipe all user data).
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Start the sideload process using the following command:
-```
-adb sideload ota-halcyon_beryl-xxxxx.zip
-```
+<InstallRom codename="beryl" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

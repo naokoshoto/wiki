@@ -5,6 +5,10 @@ pagination_prev: null
 title: "POCO F3 / Mi 11x / Redmi K40 (alioth)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+import FastbootNote from '@site/src/components/FastbootNote';
+
 # POCO F3 / Mi 11x / Redmi K40 (alioth)
 :::info
 ## Device Information
@@ -31,7 +35,7 @@ Make sure to backup your data before proceeding.
 
 ### Fastboot package installation
 
-If you want to install using the Fastboot package, the complete installation guide is available [here](/fastboot-package). Otherwise, you can follow the instructions below to flash via recovery using ADB sideload.
+<FastbootNote />
 
 ### Installing Recovery
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
@@ -42,16 +46,7 @@ If you want to install using the Fastboot package, the complete installation gui
 6. Reboot into recovery mode by typing `fastboot reboot recovery` in command line.
 
 ### Installing ROM
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-```
-adb sideload ota-halcyon_alioth-xxxxx.zip
-```
+<InstallRom codename="alioth" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

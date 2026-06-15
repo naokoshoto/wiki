@@ -5,6 +5,9 @@ pagination_prev: null
 title: "Galaxy S9 (starlte)*"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+
 # Samsung Galaxy S9 (starlte)
 :::info
 ## Device Information
@@ -43,16 +46,7 @@ heiimdall flash --RECOVERY recovery.img --no-reboot
 5. Reboot into recovery mode by holding `Power + Vol Down` and then `Power + Vol Up + Bixby`.
 
 ### Installing ROM
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-```
-adb sideload halcyon_starlte-xxxxx.zip
-```
+<InstallRom codename="starlte" prefix="halcyon" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

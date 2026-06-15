@@ -71,12 +71,12 @@ module.exports = {
           {
             href: "https://github.com/halcyonproject",
             position: "right",
-            className: "header-github-link",
+            className: "header-social-link header-github-link",
           },
           {
             href: "https://twitter.com/hlcynprjct",
             position: "right",
-            className: "header-x-link",
+            className: "header-social-link header-x-link",
           },
           {
             type: "search",
