@@ -18,7 +18,7 @@ module.exports = {
   },
 
   future: {
-    experimental_faster: {
+    faster: {
       ssgWorkerThreads: true,
     },
     v4: {
