@@ -5,6 +5,10 @@ pagination_prev: null
 title: "Redmi 9T/9T NFC/9 Power/Note 9 4G (lime)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+import FastbootNote from '@site/src/components/FastbootNote';
+
 # Redmi 9T/9T NFC/9 Power/Note 9 4G (lime)
 :::info
 ## Device Information
@@ -40,7 +44,7 @@ The easiest way to install Halcyon is via our browser-based Web Flasher.
 
 ### Fastboot package installation
 
-If you want to install using the Fastboot package, the complete installation guide is available [here](/fastboot-package). Otherwise, you can follow the instructions below to flash via recovery using ADB sideload.
+<FastbootNote />
 
 ### Installing Recovery
 1. Enter fastboot mode by using a key combination `Power + Vol Down`.
@@ -50,16 +54,7 @@ If you want to install using the Fastboot package, the complete installation gui
 6. Reboot into recovery mode by holding `Power + Vol Up`.
 
 ### Installing ROM
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-```
-adb sideload ota-halcyon_lime-xxxxx.zip
-```
+<InstallRom codename="lime" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

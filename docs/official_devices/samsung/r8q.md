@@ -5,6 +5,9 @@ pagination_prev: null
 title: "Samsung Galaxy S20 FE 5G (Qualcomm) (r8q)"
 ---
 
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+
 # Samsung Galaxy S20 FE 5G (Qualcomm) (r8q)
 
 :::danger ⚠️ ATTENTION: Check Your Processor!
@@ -54,18 +57,7 @@ heimdall flash --RECOVERY recovery.img
 5. As soon as device reboots, keep usb cable connected and press and hold `Power + Volume Up` keys in order to boot into newly flashed recovery.
 
 ### Installing ROM
-
-1. Download the latest release of Halcyon.
-2. Reboot into recovery mode.
-3. Perform a Format data.
-4. Return to the main menu.
-5. Select Apply update > Apply from ADB.
-6. Now you can start sideloading by this command:
-
-```
-adb sideload ota-halcyon_r8q-xxxxx.zip
-```
+<InstallRom codename="r8q" />
 
 ## Troubleshooting
-
-If you encounter any issues during or after the installation, feel free to ask to our chat group for solutions to common problems.
+<Troubleshooting />

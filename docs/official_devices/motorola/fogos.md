@@ -4,6 +4,11 @@ pagination_next: null
 pagination_prev: null
 title: "Motorola g34 / g35 5G (fogos)"
 ---
+
+import InstallRom from '@site/src/components/InstallRom';
+import Troubleshooting from '@site/src/components/Troubleshooting';
+import FlashingPreparation from '@site/src/components/FlashingPreparation';
+
 # Motorola g34 / g35 5G (fogos)
 :::info
 ## Device Information
@@ -40,28 +45,10 @@ Make sure to flash the required firmware to avoid bricks.
 6. Reboot into recovery mode by typing `fastboot reboot recovery` in command line or navigate through bootloader and choose `Reboot to recovery`
 
 ### Flashing Preparation
-:::caution
-This step is required to prevent boot issues or permanent device bricking. Skipping it may leave your device stuck in EDL mode with no easy recovery. Do not skip it.
-:::
-1. Download the copy-partitions zip from [here](https://mirrorbits.lineageos.org/tools/copy-partitions-20220613-signed.zip).
-2. Reboot into recovery mode.
-3. Select **Apply update > Apply from ADB**.
-4. Sideload the file using:
-```
-adb sideload copy-partitions-20220613-signed.zip
-```
-5. When presented with a screen that says **Signature verification failed**, press **Yes**.
+<FlashingPreparation />
 
 ### Installing the ROM
-1. Download the latest Halcyon build.
-2. Reboot into recovery mode.
-3. Perform a **Format Data**.
-4. Return to the main menu.
-5. Select **Apply update > Apply from ADB**.
-6. Sideload the ROM:
-```
-adb sideload ota-halcyon_fogos-xxxxx.zip
-```
+<InstallRom codename="fogos" />
 
 ## Troubleshooting
-If you encounter any issues during or after installation, feel free to ask in our chat group for help and solutions to common problems.
+<Troubleshooting />
