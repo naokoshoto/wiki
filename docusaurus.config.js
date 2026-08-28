@@ -1,7 +1,7 @@
 import { themes as prismThemes } from "prism-react-renderer";
 
 /** @type {import('@docusaurus/types').Config} */
-module.exports = {
+const config = {
   title: "Halcyon Wiki",
   tagline: "Welcome to the Halcyon Wiki!",
   favicon: "img/favicon.ico",
@@ -10,7 +10,13 @@ module.exports = {
   organizationName: "halcyonproject",
   projectName: "wiki",
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
+  onBrokenAnchors: "throw",
+
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: "throw",
+    },
+  },
 
   i18n: {
     defaultLocale: "en",
@@ -125,3 +131,5 @@ module.exports = {
       },
     }),
 };
+
+export default config;
